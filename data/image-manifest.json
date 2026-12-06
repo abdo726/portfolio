@@ -1,0 +1,182 @@
+{
+    "abm-kitchen": {
+        "cover": "assets/img/projects/abm-kitchen-cover.webp",
+        "scroll": "assets/img/projects/abm-kitchen-scroll.webp",
+        "cover_kb": 81,
+        "scroll_kb": 125
+    },
+    "al-araqah": {
+        "cover": "assets/img/projects/al-araqah-cover.webp",
+        "scroll": "assets/img/projects/al-araqah-scroll.webp",
+        "cover_kb": 77,
+        "scroll_kb": 140
+    },
+    "alabrajalmasyatcontracting": {
+        "cover": "assets/img/projects/alabrajalmasyatcontracting-cover.webp",
+        "scroll": "assets/img/projects/alabrajalmasyatcontracting-scroll.webp",
+        "cover_kb": 39,
+        "scroll_kb": 112
+    },
+    "aljadah-building": {
+        "cover": "assets/img/projects/aljadah-building-cover.webp",
+        "scroll": "assets/img/projects/aljadah-building-scroll.webp",
+        "cover_kb": 71,
+        "scroll_kb": 122
+    },
+    "alkayed": {
+        "cover": "assets/img/projects/alkayed-cover.webp",
+        "scroll": "assets/img/projects/alkayed-scroll.webp",
+        "cover_kb": 14,
+        "scroll_kb": 7
+    },
+    "allied-force": {
+        "cover": "assets/img/projects/allied-force-cover.webp",
+        "scroll": "assets/img/projects/allied-force-scroll.webp",
+        "cover_kb": 88,
+        "scroll_kb": 130
+    },
+    "alqadsyahrealestate": {
+        "cover": "assets/img/projects/alqadsyahrealestate-cover.webp",
+        "scroll": "assets/img/projects/alqadsyahrealestate-scroll.webp",
+        "cover_kb": 65,
+        "scroll_kb": 77
+    },
+    "archprime": {
+        "cover": "assets/img/projects/archprime-cover.webp",
+        "scroll": "assets/img/projects/archprime-scroll.webp",
+        "cover_kb": 100,
+        "scroll_kb": 132
+    },
+    "argan": {
+        "cover": "assets/img/projects/argan-cover.webp",
+        "scroll": "assets/img/projects/argan-scroll.webp",
+        "cover_kb": 83,
+        "scroll_kb": 123
+    },
+    "betu": {
+        "cover": "assets/img/projects/betu-cover.webp",
+        "scroll": "assets/img/projects/betu-scroll.webp",
+        "cover_kb": 109,
+        "scroll_kb": 118
+    },
+    "beyond": {
+        "cover": "assets/img/projects/beyond-cover.webp",
+        "scroll": "assets/img/projects/beyond-scroll.webp",
+        "cover_kb": 116,
+        "scroll_kb": 118
+    },
+    "cool-river": {
+        "cover": "assets/img/projects/cool-river-cover.webp",
+        "scroll": "assets/img/projects/cool-river-scroll.webp",
+        "cover_kb": 131,
+        "scroll_kb": 176
+    },
+    "danataldar": {
+        "cover": "assets/img/projects/danataldar-cover.webp",
+        "scroll": "assets/img/projects/danataldar-scroll.webp",
+        "cover_kb": 30,
+        "scroll_kb": 62
+    },
+    "dezain-clothes": {
+        "cover": "assets/img/projects/dezain-clothes-cover.webp",
+        "scroll": "assets/img/projects/dezain-clothes-scroll.webp",
+        "cover_kb": 67,
+        "scroll_kb": 58
+    },
+    "diora": {
+        "cover": "assets/img/projects/diora-cover.webp",
+        "scroll": "assets/img/projects/diora-scroll.webp",
+        "cover_kb": 123,
+        "scroll_kb": 159
+    },
+    "dr-mariam": {
+        "cover": "assets/img/projects/dr-mariam-cover.webp",
+        "scroll": "assets/img/projects/dr-mariam-scroll.webp",
+        "cover_kb": 54,
+        "scroll_kb": 144
+    },
+    "dryftqa": {
+        "cover": "assets/img/projects/dryftqa-cover.webp",
+        "scroll": "assets/img/projects/dryftqa-scroll.webp",
+        "cover_kb": 72,
+        "scroll_kb": 82
+    },
+    "elixir-perfume": {
+        "cover": "assets/img/projects/elixir-perfume-cover.webp",
+        "scroll": "assets/img/projects/elixir-perfume-scroll.webp",
+        "cover_kb": 117,
+        "scroll_kb": 114
+    },
+    "golden-star": {
+        "cover": "assets/img/projects/golden-star-cover.webp",
+        "scroll": "assets/img/projects/golden-star-scroll.webp",
+        "cover_kb": 82,
+        "scroll_kb": 110
+    },
+    "homezone": {
+        "cover": "assets/img/projects/homezone-cover.webp",
+        "scroll": "assets/img/projects/homezone-scroll.webp",
+        "cover_kb": 31,
+        "scroll_kb": 7
+    },
+    "hulm-hayat": {
+        "cover": "assets/img/projects/hulm-hayat-cover.webp",
+        "scroll": "assets/img/projects/hulm-hayat-scroll.webp",
+        "cover_kb": 101,
+        "scroll_kb": 161
+    },
+    "jolay": {
+        "cover": "assets/img/projects/jolay-cover.webp",
+        "scroll": "assets/img/projects/jolay-scroll.webp",
+        "cover_kb": 95,
+        "scroll_kb": 164
+    },
+    "la-art": {
+        "cover": "assets/img/projects/la-art-cover.webp",
+        "scroll": "assets/img/projects/la-art-scroll.webp",
+        "cover_kb": 174,
+        "scroll_kb": 185
+    },
+    "la-art2": {
+        "cover": "assets/img/projects/la-art2-cover.webp",
+        "scroll": "assets/img/projects/la-art2-scroll.webp",
+        "cover_kb": 145,
+        "scroll_kb": 176
+    },
+    "lahib-lebanese-bakery": {
+        "cover": "assets/img/projects/lahib-lebanese-bakery-cover.webp",
+        "scroll": "assets/img/projects/lahib-lebanese-bakery-scroll.webp",
+        "cover_kb": 64,
+        "scroll_kb": 123
+    },
+    "marwa-candles": {
+        "cover": "assets/img/projects/marwa-candles-cover.webp",
+        "scroll": "assets/img/projects/marwa-candles-scroll.webp",
+        "cover_kb": 59,
+        "scroll_kb": 424
+    },
+    "solineboutique": {
+        "cover": "assets/img/projects/solineboutique-cover.webp",
+        "scroll": "assets/img/projects/solineboutique-scroll.webp",
+        "cover_kb": 69,
+        "scroll_kb": 77
+    },
+    "sweets-brand": {
+        "cover": "assets/img/projects/sweets-brand-cover.webp",
+        "scroll": "assets/img/projects/sweets-brand-scroll.webp",
+        "cover_kb": 133,
+        "scroll_kb": 139
+    },
+    "taxuity": {
+        "cover": "assets/img/projects/taxuity-cover.webp",
+        "scroll": "assets/img/projects/taxuity-scroll.webp",
+        "cover_kb": 76,
+        "scroll_kb": 167
+    },
+    "turboaperentals": {
+        "cover": "assets/img/projects/turboaperentals-cover.webp",
+        "scroll": "assets/img/projects/turboaperentals-scroll.webp",
+        "cover_kb": 112,
+        "scroll_kb": 134
+    }
+}
